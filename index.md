@@ -9,7 +9,7 @@ country: "gb"      # lowercase two-letter ISO country code such as "fr" (see htt
 language: "en"     # lowercase two-letter ISO language code such as "fr" (see https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the workshop
 latitude: "51.556023"        # decimal latitude of workshop venue (use https://www.latlong.net/)
 longitude: "-0.279519"       # decimal longitude of the workshop venue (use https://www.latlong.net)
-humandate: "Feb 03, 2026 to Feb 04, 2026"    # human-readable dates for the workshop (e.g., "Feb 17-18, 2020")
+humandate: "Feb 03, 2026"    # human-readable dates for the workshop (e.g., "Feb 17-18, 2020")
 humantime: "09:00 to 17:00 (UTC)"    # human-readable times for the workshop e.g., "9:00 am - 4:30 pm CEST (7:00 am - 2:30 pm UTC)"
 startdate: 2026-02-03      # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
 enddate: 2026-02-04        # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
